@@ -1,0 +1,1 @@
+// JS vacío para futuras mejoras
